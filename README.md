@@ -1,5 +1,10 @@
 ## Welcome to my academic website!
-🚧 Under construction
+🎓 About me  
+I’m a Full Professor of Economics at the Federal University of Juiz de Fora (UFJF). I hold a PhD in Economic Theory from the University of São Paulo, with research experience at the University of Illinois at Urbana-Champaign.
+
+My work explores applied microeconomics — especially labor economics, economics of education, and public policy evaluation — with a focus on inequality, migration, and education.
+
+I’ve coordinated the Graduate Program in Economics (PPGE-UFJF), served as Vice President of the Brazilian Econometric Society, and currently act as Associate Editor of Economia Aplicada. I also coordinate ECONS, the UFJF Economics Research Lab, and lead NIETES, the CNPq research group on labor and social economics.
 
 <!--
 **ricfreg/ricfreg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
